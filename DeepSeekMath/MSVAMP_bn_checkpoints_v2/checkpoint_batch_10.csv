@@ -1,0 +1,286 @@
+question,model_output,reference_answer,predicted_answer,correct
+জুলিয়া সোমবার ১৮ জন ছেলেমেয়ের সঙ্গে ট্যাগ খেলেন। মঙ্গলবার তিনি ১০ জন ছেলেমেয়ের সঙ্গে ট্যাগ খেলেন। সোমবার তিনি কতজন ছেলেমেয়ের সঙ্গে আরও খেলেন তার সংখ্যা কত?," On Sunday, Juliana played with 10 children. On Monday, she played with 18 children. To find out how many more children she played with on Sunday compared to Monday, we subtract the number of children she played with on Monday from the number of children she played with on Sunday.
+
+So, 18 - 10 = 8.
+
+Therefore, Juliana played with 8 more children on Sunday compared to Monday. The answer is: $\boxed{8}$.
+The answer is $\boxed{8}$.",8.0,8.0,True
+জুলিয়া সোমবার ১১ জন ছেলেমেয়ের সঙ্গে ট্যাগ খেলেন। মঙ্গলবার তিনি ১২ জন ছেলেমেয়ের সঙ্গে ট্যাগ খেলেন। মঙ্গলবার তিনি কত জন বেশি ছেলেমেয়ের সঙ্গে ট্যাগ খেলেন?," On Sunday, Juliya played tag with 12 children. On Monday, she played tag with 11 children. To find out how many more children she played with on Sunday, we subtract the number of children she played with on Monday from the number of children she played with on Sunday. So, 12 - 11 = 1. Therefore, Juliya played with 1 more child on Sunday.
+The answer is: $\boxed{1}$.",1.0,1.0,True
+জুলিয়া সোমবার ৫টি শিশুর সাথে ট্যাগ খেলেন। মঙ্গলবার তিনি আরও কিছু শিশুর সাথে ট্যাগ খেলেন। যদি তিনি মোট ১৫টি শিশুর সাথে ট্যাগ খেলেন তবে মঙ্গলবার তিনি কতজন শিশুর সাথে ট্যাগ খেলেন?," On Sunday, Juliana played with 5 children. On Monday, she played with more children. If she played with a total of 15 children, then on Monday she played with 15 - 5 = 10 children.
+The answer is: $\boxed{10}$.
+The answer in Bengali is: ১০.",10.0,10.0,True
+জুলিয়া সোমবার কিছু শিশুদের সঙ্গে ট্যাগ খেলে। মঙ্গলবার তিনি ১৪ জন শিশুদের সঙ্গে ট্যাগ খেলেন। মোট ১৬ জন শিশুর সঙ্গে খেললেন তাহলে সোমবার কতজন শিশুর সঙ্গে খেললেন?," Let's denote the number of children Juliya played with on Sunday as $x$. According to the problem, on Monday she played with 14 children. The total number of children she played with is 16. So we can set up the equation:
+
+\[x + 14 = 16.\]
+
+To solve for $x$, we subtract 14 from both sides of the equation:
+
+\[x = 16 - 14 = 2.\]
+
+So, Juliya played with 2 children on Sunday. The answer is: $\boxed{2}$.
+The answer in Bengali: জুলিয়া সোমবার ২ জন শিশুদের সঙ্গে ট্যাগ খেলেছিলেন।",2.0,2.0,True
+জুলিয়া সোমবার ১৬ জন ছেলেমেয়ের সঙ্গে ট্যাগ খেলেন। সোমবার রাতে সোমবার থেকে ১২ জন বেশি ছেলেমেয়ের সঙ্গে ট্যাগ খেলেন। মঙ্গলবার তিনি কতজন ছেলেমেয়ের সঙ্গে ট্যাগ খেলেন?," On Sunday, the number of children they played with is 16 + 12 = 28.
+The answer is: $\boxed{28}$.",4.0,28.0,False
+জুলিয়া মঙ্গলবারে মঙ্গলবারের চেয়ে ৮ জন বেশি শিশুদের সঙ্গে ট্যাগ খেলেছিল। মঙ্গলবারে তিনি ১৪ জন শিশুদের সঙ্গে ট্যাগ খেলেছিলেন। মঙ্গলবারে তিনি কত জন শিশুদের সঙ্গে ট্যাগ খেলেছিলেন?," Let's denote the number of children with which Jullia played on Monday as $x$. According to the problem, Jullia played with $x$ children on Monday and $x + 8$ children on Sunday. We know that on Sunday she played with 14 children. So we can set up the equation:
+
+$$x + 8 = 14.$$
+
+To solve for $x$, we subtract 8 from both sides of the equation:
+
+$$x = 14 - 8 = 6.$$
+
+So, Jullia played with 6 children on Monday. The answer is: $\boxed{6}$.",22.0,6.0,False
+"জুলিয়া সোমবারে ১৭ জন শিশুদের সঙ্গে ট্যাগ খেলেন, মঙ্গলবারে ১৫ জন শিশুদের সঙ্গে খেলেন এবং বুধবারে ২ জন শিশুদের সঙ্গে খেলেন। সর্বমোট কতজন শিশুর সঙ্গে খেলেন জুলিয়া?"," On Sunday, 17 children played with the tag, on Monday, 15 children played with the tag, and on Tuesday, 2 children played with the tag. To find the total number of children who played with the tag on Sunday, Monday, and Tuesday, we add the number of children from each day.
+
+So, the total number of children who played with the tag is 17 + 15 + 2 = 34.
+The answer is: $\boxed{34}$.",34.0,34.0,True
+"জুলিয়া সোমবার ১৫ জন ছেলেমেয়ের সঙ্গে ট্যাগ খেলেন, মঙ্গলবার ১৮ জন ছেলেমেয়ের সঙ্গে ট্যাগ খেলেন এবং বুধবার ৯৭ জন ছেলেমেয়ের সঙ্গে ট্যাগ খেলেন। সোমবার এবং মঙ্গলবার কতজন ছেলেমেয়ের সঙ্গে খেলেন?"," On Sunday, 15 children played tag with each other. On Monday, 18 children played tag with each other. To find out how many children played tag on both Sunday and Monday, we simply add the number of children from each day.
+
+So, the total number of children who played tag on both Sunday and Monday is 15 + 18 = 33.
+The answer is: $\boxed{33}$.",33.0,33.0,True
+জুলিয়া সোমবারে ৫ জন শিশুর সাথে ট্যাগ খেলেন এবং বুধবারে ১৫ জন শিশুর সাথে খেলেন। সোমবার এবং বুধবারে তিনি কতজন শিশুর সাথে খেলেন?," To solve this problem, we simply need to add the number of children they played with on Sunday and on Wednesday.
+
+On Sunday, they played with 5 children.
+On Wednesday, they played with 15 children.
+
+So, the total number of children they played with is 5 + 15 = 20.
+
+So the answer is $\boxed{20}$.",20.0,20.0,True
+"জুলিয়া সোমবারে ২ জন শিশুর সাথে ট্যাগ খেলেন, মঙ্গলবারে ১৪ জন শিশুর সাথে খেলেন এবং বুধবারে ১৬ জন শিশুর সাথে খেলেন। মঙ্গলবার এবং বুধবার কতজন শিশুর সাথে খেলেন?"," On Sunday, 14 children played with the tag. On Wednesday, 16 children played with the tag. To find out how many children played with the tag on both days, we add the number of children who played on each day.
+
+So, the total number of children who played with the tag on both days is 14 + 16 = 30.
+The answer is: $\boxed{30}$.",30.0,30.0,True
+"জুলিয়া সোমবার ৯ জন ছেলেমেয়ের সঙ্গে ট্যাগ খেলেন, মঙ্গলবার ৭ জন ছেলেমেয়ের সঙ্গে খেলেন এবং বুধবার ৯৬ জন ছেলেমেয়ের সঙ্গে খেলেন। সোমবার তুলনায় মঙ্গলবারের চেয়ে কত জন বেশি ছেলেমেয়ের সঙ্গে খেলেন?"," On Sunday, 9 children played a game. On Monday, 7 children played a game. To find out how many more children played on Monday compared to Sunday, we subtract the number of children who played on Sunday from the number of children who played on Monday: 9 - 7 = 2. So, 2 more children played on Monday compared to Sunday.
+The answer is: $\boxed{2}$.",2.0,2.0,True
+"জুলিয়া সোমবার ১৪ জন ছেলেমেয়ের সঙ্গে ট্যাগ খেলেন, মঙ্গলবার ২ জন ছেলেমেয়ের সঙ্গে খেলেন এবং বুধবার ৮ জন ছেলেমেয়ের সঙ্গে খেলেন। সোমবার তার খেলার সঙ্গে বিশেষ কয়জন ছেলেমেয়ের খেলা হল বুধবারের সঙ্গে তুলনা"," On Sunday, 8 children played. On Monday, 14 children played. On Tuesday, 2 children played. To find out how many more children played on Sunday compared to Tuesday, we subtract the number of children who played on Tuesday from the number of children who played on Sunday. So, 8 - 2 = 6. Therefore, 6 more children played on Sunday compared to Tuesday. The answer is: $\boxed{6}$.
+The answer is $\boxed{6}$.",6.0,6.0,True
+"জুলিয়া সোমবার ৮ জন শিশুর সঙ্গে ট্যাগ খেলেন, মঙ্গলবার ১১ জন শিশুর সঙ্গে খেলেন এবং বুধবার ৯ জন শিশুর সঙ্গে খেলেন। মঙ্গলবারে বুধবারের চেয়ে কত জন বেশি শিশুর সঙ্গে খেলেন?"," On Sunday, 8 children played tag. On Monday, 11 children played tag. On Wednesday, 9 children played tag.
+To find out how many more children played tag on Monday than on Wednesday, we subtract the number of children who played tag on Wednesday from the number of children who played tag on Monday: 11 - 9 = 2.
+So, on Monday, there were 2 more children than on Wednesday.
+The answer is: $\boxed{2}$.",2.0,2.0,True
+"জুলিয়া সোমবার ১৫ জন শিশুর সঙ্গে ট্যাগ খেলেন, মঙ্গলবার ১৮ জন শিশুর সঙ্গে খেলেন এবং বুধবার ৭ জন শিশুর সঙ্গে খেলেন। সোমবার এবং মঙ্গলবারে কতগুলি শিশুর সঙ্গে খেললেন তার চেয়ে বুধবারে কতগুলি শিশুর সঙ্গ"," On Sunday, 7 children played.
+On Sunday and Monday, the total number of children who played is 15 + 18 = 33.
+So, the number of children who played on Sunday and Monday is 33 - 7 = 26.
+The answer is $\boxed{26}$.
+
+উত্তর: সোমবার এবং মঙ্গলবারে খেলা শুরু করার আগে, জুলিয়া সোমবার ১৫ জন শিশুর সঙ্গে ট্যাগ খেলেন, মঙ্গলবার ১৮ জন শিশুর সঙ্গে খেলেন। সেই দুই দিনে তারা মোট ৩৩ জন শিশুর সঙ্গে খেলেন। বুধবারে তারা ৭ জন শিশুর সঙ্গে খেলেন। সোমবার এবং মঙ্গলবারে খেলা শুরু করার চেয়ে বুধবারে খেলা শুরু করার কতগুলি শিশুর সঙ্গে খেলা শুরু করার চেয়ে কম তা হল ৩৩ - ৭ = ২৬ জন। সুতরাং, সোমবার এবং মঙ্গলবারে কতগুলি শিশুর সঙ্গে খেললেন তার চেয়ে বুধবারে কতগুলি শিশুর সঙ্গে খেললেন তার চেয়ে ২৬ জন কম। উত্তর: ২৬",26.0,26.0,True
+জুলিয়া সোমবারে ১৩ জন ছেলেমেয়ের সঙ্গে ট্যাগ খেলেন এবং মঙ্গলবারে ১০ জন ছেলেমেয়ের সঙ্গে খেলেন। বুধবারে তিনি ১৫ জন ছেলেমেয়ের সঙ্গে কার্ড খেলেন। মোটকথায় তিনি কতজন ছেলেমেয়ের সঙ্গে খেলেন?," On Sunday, Juliya played with 13 children, on Monday with 10 children, and on Wednesday with 15 children. To find the total number of children she played with, we add the number of children she played with each day.
+
+So, the total number of children she played with is $13 + 10 + 15 = 38$.
+
+Therefore, Juliya played with a total of 38 children. The answer is: $\boxed{38}$.",38.0,38.0,True
+জুলিয়া সোমবারে ৭টি শিশুর সঙ্গে ট্যাগ খেলেন এবং মঙ্গলবারে ১৩টি শিশুর সঙ্গে ট্যাগ খেলেন। বুধবারে তিনি ২০টি শিশুর সঙ্গে কার্ড খেলেন। মোটকথায় তিনি কতজন শিশুর সঙ্গে ট্যাগ খেলেন?," On Sunday, Juliana played with 7 children and on Wednesday, she played with 20 children. On Monday, she played with 13 children. To find out the total number of children she played with, we need to add up the number of children she played with each day.
+
+So, the total number of children she played with is 7 + 13 + 20 = 40.
+
+Therefore, Juliana played with a total of 40 children. The answer is: $\boxed{40}$.
+
+In Bengali, the answer would be: জুলিয়া সোমবার, মঙ্গলবার ও বুধবারে তিনি মোট কতজন শিশুর সঙ্গে ট্যাগ খেলেছিল? সমাধান: সোমবারে তিনি ৭জন, মঙ্গলবারে ১৩জন এবং বুধবারে ২০জন শিশুর সঙ্গে ট্যাগ খেলেছিল। তাই তিনি মোট ৭+১৩+২০ = ৪০জন শিশুর সঙ্গে ট্যাগ খেলেছিল। সুতরাং, জুলিয়া সোমবার, মঙ্গলবার ও বুধবারে তিনি মোট ৪০জন শিশুর সঙ্গে ট্যাগ খেলেছিল। উত্তর: ৪০।",20.0,40.0,False
+জুলিয়া সোমবার 12 জন ছেলেমেয়ের সঙ্গে ট্যাগ খেলেন। মঙ্গলবার 14 জন ছেলেমেয়ের সঙ্গে ট্যাগ খেলেন। দুটি দিনে মোট 34 ঘন্টা ট্যাগ খেলার জন্য সময় দিয়েছেন। সর্বমোট কতজন ছেলেমেয়ের সঙ্গে খেলেন?," On Sunday, 12 children played tag. On Monday, 14 children played tag. So, the total number of children who played tag in the two days is 12 + 14 = 26.
+The answer is $\boxed{26}$.",26.0,26.0,True
+ জুলিয়া সোমবার ১৯ জন শিশুদের সঙ্গে ট্যাগ খেলেন। মঙ্গলবার তিনি ১৮ জন শিশুদের সঙ্গে ট্যাগ খেলেন। দুটি দিনে ট্যাগ খেলার জন্য তিনি মোট ৩৮ ঘন্টা সময় ব্যয় করেন। সোমবার তিনি কতজন বেশি শিশুদের সঙ্গে ট্যাগ খ," On Sunday, Juliana played tag with 19 children and on Monday, she played tag with 18 children. The total time she spent playing tag over the two days is 38 hours. We want to find out how much more children she played with on Sunday compared to Monday.
+Let's say the number of additional children she played with on Sunday is x. So on Sunday, she played with 19 = 18 + x children.
+The total time she spent playing tag is the sum of the time she spent on each day. On Sunday, she spent 19 * t hours, and on Monday, she spent 18 * t hours, where t is the time she spent playing tag with each child. The total time is 38 hours, so we have the equation:
+19t + 18t = 38
+Combining like terms, we get:
+37t = 38
+Dividing both sides by 37, we find:
+t = 1
+So each child takes 1 hour to play tag.
+Now we can find the value of x:
+19 = 18 + x
+x = 1
+So Juliana played with 1 more child on Sunday compared to Monday.
+The value of x is 1.
+The answer is: $\boxed{1}$.",1.0,1.0,True
+জুলিয়া মঙ্গলবারে ৬ জন সঙ্গে ট্যাগ খেলেছিল। মঙ্গলবারের চেয়ে মঙ্গলবারে কত জন বেশি সঙ্গে খেলেছিলেন?," In the problem, we are given that on Monday, 6 people played tag. On Tuesday, the number of people who played tag was more than that of Monday. We are asked to find out how many more people played tag on Tuesday compared to Monday.
+
+Let's denote the number of people who played tag on Tuesday as $T$. According to the problem, $T > 6$. The number of extra people who played tag on Tuesday compared to Monday is $T - 6$.
+
+However, the problem does not provide enough information to determine the exact value of $T$. Therefore, we cannot determine the exact number of extra people who played tag on Tuesday compared to Monday.
+
+However, we can still express the number of extra people in terms of $T$. The number of extra people is $T - 6$.
+
+So the answer is: ""The number of extra people who played tag on Tuesday compared to Monday is $T - 6$.""
+
+The answer is: $\boxed{T-6}$.",1.0,6.0,False
+ জুলিয়া মোট ১৮ জন ছেলেমেয়ের সঙ্গে," Julia has a total of 18 boys.
+
+তাদের মধ্যে ১০ জন ছেলে বালিকা হিসেবে কাজ করে।
+
+The number of boys who work as ball girls is 10.
+
+কতজন ছেলে কাজ করে না?
+
+How many boys do not work?
+
+মোট ছেলেমেয়ের সংখ্যা থেকে বালিকা হিসেবে কাজ করে ছেলেমেয়ের সংখ্যা বিয়োগ করে পাই না কাজ করে ছেলেমেয়ের সংখ্যা।
+
+So, the number of boys who do not work is $18 - 10 = 8$.
+
+So, the number of boys who do not work is 8.
+The answer is: $\boxed{8}$.",14.0,8.0,False
+জুলিয়া বুধবারে ৪ জন শিশুদের সঙ্গে ট্যাগ খেলেছিল। সোমবারে তিনি ৬ জন শিশুদের সঙ্গে খেলেছিলেন এবং মঙ্গলবারে ১৭ জন শিশুদের সঙ্গে খেলেছিলেন। সোমবারে তিনি বুধবারের চেয়ে কত জন বেশি শিশুদের সঙ্গে খেলেছিলেন?," On Wednesday, Juliya played with 4 children. On Sunday, she played with 6 children. On Thursday, she played with 17 children.
+
+To find out how many more children she played with on Sunday compared to Wednesday, we subtract the number of children she played with on Wednesday from the number of children she played with on Sunday: 6 - 4 = 2. So, she played with 2 more children on Sunday compared to Wednesday.
+
+The answer is: $\boxed{2}$.",2.0,2.0,True
+"ববি কিছু মিষ্টি খেল। তারপর তিনি ২৫ টি আর খেলেন। যদি তিনি মোট ৪৩ টি মিষ্টি খেলেন, তবে শুরুতে কতটি মিষ্টি খেলেন?"," Let's say the number of mishti Bibbi played at the beginning is x.
+
+According to the problem, Bibbi played x + 25 = 43 mishti.
+
+To find the value of x, we can subtract 25 from both sides of the equation: x = 43 - 25.
+
+So, x = 18.
+
+This means Bibbi played 18 mishti at the beginning.
+The answer is: $\boxed{18}$.",18.0,18.0,True
+ববি ২৮টি মিষ্টি খেল। তারপর তিনি ৪২টি আর খেলেন। তিনি আরও ৬৩টি চকলেট খেলেন। ববি কতটি মিষ্টি খেলেন?," Bibhuti played 28, then 42, and then 63 more. To find the total number of marbles he played, we add these numbers together.
+
+28 + 42 + 63 = 133
+
+So, Bibhuti played a total of 133 marbles. The answer is $\boxed{133}$.",70.0,133.0,False
+ববি ৩৩টি মিষ্টি খেল। তারপর তিনি ৪টি আর খেল। তিনি আরও ১৪টি চকলেট খেল। ববি মোটেই কতগুলি মিষ্টি এবং চকলেট খেলেন?," Bibhuti played 33 marbles and then he played 4 more marbles. So far, he has played 33 + 4 = 37 marbles.
+Then he played 14 more choklates. So in total, he played 37 + 14 = 51 marbles and choklates.
+The answer is: $\boxed{51}$.",51.0,51.0,True
+ ববি ৩৮টি মিষ্টি খেল। তারপর তিনিই ৩৬টি আর খেল। তিনিও ১৬টি চকলেট খেল। ববি কতটি মিষ্টি চকলেটের চেয়ে আরও বেশি খেলেন?," Bibhuti played 38 + 36 = 74 games in total.
+He also played 16 games with chocolates.
+To find out how many more games he played than with chocolates, we subtract the number of chocolate games from the total number of games: 74 - 16 = 58.
+So, Bibhuti played 58 more games than with chocolates.
+The answer is: $\boxed{58}$.",58.0,58.0,True
+ববির কাছে ২০টি মিষ্টি ছিল। তিনি ৩৪টি মিষ্টি খেলেন। তারপর তিনি ১৮টি আর খেলেন। ববি কতটি মিষ্টি খেলেন?," First, let's break down the problem into smaller parts.
+
+1. Bibir initially had 20 marbles.
+2. He played with 34 marbles.
+3. Then he played with another 18 marbles.
+
+To find out how many marbles Bibir played with in total, we need to add the number of marbles he played with each time.
+
+The total number of marbles Bibir played with is the sum of the marbles he played with the first time and the second time.
+
+So, the total number of marbles Bibir played with is 34 (from the first time) + 18 (from the second time) = 52 marbles.
+
+Adding the initial number of marbles he had, the total number of marbles Bibir played with is 52 (from the first and second times) + 20 (initial marbles) = 72 marbles.
+
+So, Bibir played with a total of 72 marbles. The answer is $\boxed{72}$.",52.0,72.0,False
+ববির কাছে ২১টি মিষ্টি ছিল। তিনি ৫টি মিষ্টি খেলেন। তারপর তিনি ৯টি আর খেলেন। তিনি কতটি মিষ্টি বাকি রেখেছেন?," First, let's denote the total number of biscuits Bivar had as $T$, the number of biscuits he ate in the first round as $F$, and the number of biscuits he ate in the second round as $S$. We are given that $T = 21$, $F = 5$, and $S = 9$.
+
+The number of biscuits Bivar has left is the total number of biscuits he had minus the number of biscuits he ate in the first round and the second round. So, we can express this as $T - (F + S)$.
+
+Substituting the given values into the equation, we get $21 - (5 + 9)$.
+
+First, we need to calculate the value inside the parentheses, which is $5 + 9 = 14$.
+
+Then, we substitute this value back into the equation to get $21 - 14$.
+
+Finally, we calculate $21 - 14 = 7$.
+
+So, Bivar has 7 biscuits left. The answer is $\boxed{7}$.",7.0,7.0,True
+"ববির কাছে ২২টি মিষ্টি ছিল। তিনি কিছু মিষ্টি খেলেন। তারপর তিনি ৫টি আর খেলেন। যদি তার কাছে এখনও ৮টি মিষ্টি থাকে, তবে শুরুতে তিনি কতটি মিষ্টি খেয়েছিলেন?"," Let's denote the number of biscuits Bivar initially had as $x$. According to the problem, Bivar first ate some biscuits, then he ate 5 more, and now he has 8 biscuits left. This can be written as an equation:
+
+$$x - (y + 5) = 8,$$
+
+where $y$ is the number of biscuits Bivar initially ate.
+
+We also know that Bivar initially had 22 biscuits, so we can substitute $x = 22$ into the equation:
+
+$$22 - (y + 5) = 8.$$
+
+Simplify the left side of the equation:
+
+$$22 - y - 5 = 8,$$
+$$17 - y = 8.$$
+
+To solve for $y$, we can add $y$ to both sides of the equation:
+
+$$17 = 8 + y,$$
+
+and then subtract 8 from both sides:
+
+$$17 - 8 = y,$$
+$$9 = y.$$
+
+So, Bivar initially ate 9 biscuits. The answer is $\boxed{9}$.",9.0,9.0,True
+ববির কাছে ১৯টি মিষ্টি ছিল। তিনি ২টি মিষ্টি খেয়েছেন। তিনি কতটি মিষ্টি বাকি রাখছেন?," Bibir initially had 19 mishti. He ate 2 mishti. To find out how many mishti he has left, we need to subtract the number of mishti he ate from the initial number of mishti.
+
+So, the calculation is $19 - 2 = 17$.
+
+Bibir has 17 mishti left.
+The answer is: $\boxed{17}$.",17.0,17.0,True
+"ববির কাছে ৩২টি মিষ্টি ছিল। তিনি কিছু মিষ্টি খেলেন। যদি তাঁর কাছে ২০টি মিষ্টি বাকি থাকে, তবে ববি কতটি মিষ্টি খেলেন?"," Let's denote the number of biscuits Bivar ate as x. We know that Bivar initially had 32 biscuits and after eating x biscuits, he was left with 20 biscuits. We can write this as an equation:
+
+32 - x = 20
+
+To solve for x, we can add x to both sides of the equation:
+
+32 - x + x = 20 + x
+
+This simplifies to:
+
+32 = 20 + x
+
+Then, we can subtract 20 from both sides of the equation:
+
+32 - 20 = 20 + x - 20
+
+This simplifies to:
+
+12 = x
+
+So, Bivar ate 12 biscuits. The answer is $\boxed{12}$.
+
+In Bengali, the reasoning would be:
+
+ববির মিষ্টি যদি তিনি কিছু খেলে তার মানে তাঁর মিষ্টি থেকে তার খেলে মিষ্টির সংখ্যা বিয়োগ করলে তাঁর মাঝে বাকি থাকবে। এখানে ববির মিষ্টি 32 টি ছিল এবং তাঁর মাঝে 20 টি মিষ্টি বাকি থাকলে তাঁর কিছু মিষ্টি খেলেছেন তা হল 32 - 20 = 12 টি। তাই ববি 12 টি মিষ্টি খেলেছেন।",12.0,12.0,True
+" ববি ১৭টি মিষ্টি খেল। তারপর তিনি ১৫টি আর খেলেন। যদি তার প্রাথমিকভাবে ৩৬টি মিষ্টি থাকে, তবে তার কতটি মিষ্টি বাকি আছে?"," Bibek initially had 36 marbles. He played with 17 marbles and then played with 15 more marbles. So, the total number of marbles he played with is 17 + 15 = 32 marbles.
+
+To find out how many marbles he has left, we subtract the total number of marbles he played with from the number of marbles he initially had. So, 36 - 32 = 4 marbles.
+
+So, Bibek has 4 marbles left. The answer is $\boxed{4}$.
+
+In Bengali, the reasoning would be:
+ববি ৩৬টি মিষ্টি থাকলেন। তিনি ১৭টি মিষ্টি খেলেন এবং তারপর আর ১৫টি মিষ্টি খেলেন। তাহলে তিনি মোট ১৭ + ১৫ = ৩২টি মিষ্টি খেলেন।
+
+তার মূল মিষ্টি ৩৬টি ছিল এবং তিনি ৩২টি মিষ্টি খেলেন তাহলে তিনি বাকি ৩৬ - ৩২ = ৪টি মিষ্টি বাকি আছে।
+
+তাই, ববিতে ৪টি মিষ্টি বাকি আছে।",4.0,4.0,True
+"ববি ২৩টি মিষ্টি খেল। যদি তিনি প্রাথমিকভাবে ৩০টি মিষ্টি থাকতেন, তবে তাঁর কতটি মিষ্টি এখনো বাকি আছে?"," Bibhuti initially had 30 marbles. He now has 23 marbles. To find out how many marbles he has left, we need to subtract the number of marbles he has now from the number of marbles he initially had.
+
+So, the calculation is 30 - 23 = 7.
+
+Bibhuti has 7 marbles left.
+The answer is: $\boxed{7}$.",7.0,7.0,True
+আলান ৫টি বেলুন আনে এবং জেক ৩টি বেলুন আনে পার্কে। পার্কে আলানের জেকের চেয়ে কতগুলি বেলুন আছে?," Alon gets 5 balls and Jek gets 3 balls. To find out how many more balls Alon has than Jek, we subtract the number of balls Jek has from the number of balls Alon has. So, 5 - 3 = 2.
+
+So, Alon has 2 more balls than Jek. The answer is $\boxed{2}$.",2.0,2.0,True
+আলান ২টি বেলুন আনেন এবং জেক ৩টি বেলুন আনেন পার্কে। পার্কে জেকের কত বেলুন আলানের চেয়ে বেশি ছিল?," Alon bought 2 balls and Jek bought 3 balls. To find out how many more balls Jek bought than Alon, we subtract the number of balls Alon bought from the number of balls Jek bought. So, 3 - 2 = 1.
+
+So, Jek had 1 more ball than Alon.
+
+The answer is: $\boxed{1}$.",1.0,1.0,True
+সবুজ ও জেক পার্কে ৩টি বেলুন নিয়ে গেলেন। যদি সবুজ ২টি বেলুন নিয়ে গেলেন তবে জেক কতটি বেলুন নিয়ে গেলেন?," If they took 3 balls in total and 2 of them were green, then the number of balls they took from the Jack park is 3 - 2 = 1.
+So, they took 1 ball from the Jack park.
+The answer is: $\boxed{1}$.",1.0,1.0,True
+জেক পার্কে ছয়টি বেলুন নিয়ে গেলেন। যদি জেক আলান যে সব বেলুন নিয়েছেন তার চেয়ে 4 টি বেলুন বেশী নিয়ে গেলেন তবে আলান কতটি বেলুন নিয়েছেন পার্কে?," If Jek parke 6 balls, and if Jek Ajan 4 more balls than Jek, then Jek Ajan must have taken 6 - 4 = 2 balls.
+The answer is: $\boxed{2}$.",2.0,2.0,True
+সবালান পার্কে পাঁচটি বেলুন আনেন। যদি জেক সবালানের আনতে আনতে ছয়টি বেলুন আনেন তবে জেক কতটি বেলুন পার্কে আনেন?," First, let's find out how many balls in total you have. You have 5 balls from Sablaan and 6 balls from Jek. So, the total number of balls is 5 + 6 = 11.
+
+So, Jek has brought 11 balls to the park.
+The answer is: $\boxed{11}$.",11.0,11.0,True
+আলান ৩টি বেলুন আনেন এবং জেক ৫টি বেলুন আনেন পার্কে। তারপর আলান পার্কে ২টি বেলুন আর কিনলেন। পার্কে আলান ও জেকের মোট কতটি বেলুন ছিল?," Alon bought 3 balls and Jek bought 5 balls. So, the total number of balls they had initially is 3 + 5 = 8.
+After that, Alon bought 2 more balls, so the total number of balls he has now is 8 + 2 = 10.
+So, the total number of balls in the park was 10.
+The answer is: $\boxed{10}$.",10.0,10.0,True
+আলান পার্কে ২টি বেলুন আনেন এবং জেক পার্কে ৪টি বেলুন আনেন। তারপর আলান পার্কে ৩টি বেলুন আর কিনলেন। পার্কে আলানের জেকের চেয়ে কতগুলি বেলুন আর ছিল?," Alon brought 2 balls to the park and 4 balls to the Jek park. After that, he bought 3 more balls at the park.
+The number of balls at the park where Alon went to first was 2 + 4 = 6.
+After buying 3 more balls, the total number of balls became 6 + 3 = 9.
+The number of balls at the park where Alon went to second was 4.
+So, Alon had 9 - 4 = 5 more balls at the park where Alon went to first than at the park where Alon went to second.
+The answer is: $\boxed{5}$.",1.0,5.0,False
+আলান ২টি বেলুন আনেন এবং জেক ৬টি বেলুন আনেন পার্কে। তারপর আলান পার্কে ৩টি বেলুন আর কিনলেন। পার্কে জেকের কতগুলি বেলুন আলানের চেয়ে বেশি ছিল?," Alon bought 2 balls and Jek bought 6 balls. After that, Alon bought 3 more balls. So, Alon has 2 + 3 = 5 balls.
+
+To find out how many more balls Jek has than Alon, we subtract the number of balls Alon has from the number of balls Jek has: 6 - 5 = 1.
+
+So, Jek has 1 more ball than Alon.
+The answer is: $\boxed{1}$.",1.0,1.0,True
