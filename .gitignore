@@ -18,9 +18,10 @@ Qwen3_8B/MGSM_en_checkpoints
 Qwen3_8B/MGSM_bn_checkpoints
 Qwen3_8B/MSVAMP_en_checkpoints
 Qwen3_8B/MSVAMP_bn_checkpoints
-Qwen3.5_9B/unsloth_compiled_cache
-Qwen3.5_9B/MGSM_en_checkpoints
-Qwen3.5_9B/MGSM_bn_checkpoints
-Qwen3.5_9B/MSVAMP_en_checkpoints
-Qwen3.5_9B/MSVAMP_bn_checkpoints
+Gemma3_4B/unsloth_compiled_cache
+Gemma3_4B/MGSM_en_checkpoints
+Gemma3_4B/MGSM_bn_checkpoints
+Gemma3_4B/MGSM_bn_checkpoints.v2
+Gemma3_4B/MSVAMP_en_checkpoints
+Gemma3_4B/MSVAMP_bn_checkpoints
 
