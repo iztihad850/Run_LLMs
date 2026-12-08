@@ -9,7 +9,7 @@ DeepSeekMath_7B/unsloth_compiled_cache
 LLaMA_3.1_8B/unsloth_compiled_cache
 LLaMA_3.1_8B/MGSM_en_checkpoints
 LLaMA_3.1_8B/MGSM_bn_checkpoints
-LLaMA_3.1_8B/MGSM_bn_checkpoints.V2
+LLaMA_3.1_8B/MGSM_bn_checkpoints.v2
 LLaMA_3.1_8B/MSVAMP_en_checkpoints
 LLaMA_3.1_8B/MSVAMP_bn_checkpoints
 /unsloth_compiled_cache
@@ -24,12 +24,6 @@ Gemma3_4B/MGSM_bn_checkpoints
 Gemma3_4B/MGSM_bn_checkpoints.v2
 Gemma3_4B/MSVAMP_en_checkpoints
 Gemma3_4B/MSVAMP_bn_checkpoints
-GLM_4_9B/unsloth_compiled_cache
-GLM_4_9B/MGSM_en_checkpoints
-GLM_4_9B/MGSM_bn_checkpoints
-GLM_4_9B/MGSM_bn_checkpoints.v2
-GLM_4_9B/MSVAMP_en_checkpoints
-GLM_4_9B/MSVAMP_bn_checkpoints
 Ministral_3_8B/unsloth_compiled_cache
 Ministral_3_8B/MGSM_en_checkpoints
 Ministral_3_8B/MGSM_bn_checkpoints
