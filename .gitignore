@@ -36,4 +36,10 @@ m_CoT_7B/MGSM_bn_checkpoints
 m_CoT_7B/MGSM_bn_checkpoints.v2
 m_CoT_7B/MSVAMP_en_checkpoints
 m_CoT_7B/MSVAMP_bn_checkpoints
+Phi_4_mini_reasoning/unsloth_compiled_cache
+Phi_4_mini_reasoning/MGSM_en_checkpoints
+Phi_4_mini_reasoning/MGSM_bn_checkpoints
+Phi_4_mini_reasoning/MGSM_bn_checkpoints.v2
+Phi_4_mini_reasoning/MSVAMP_en_checkpoints
+Phi_4_mini_reasoning/MSVAMP_bn_checkpoints
 
